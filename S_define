@@ -1,0 +1,33 @@
+/************************TRICK HEADER*************************
+PURPOSE:
+    (S_define file for mass-spring-damper model)
+    
+*************************************************************/
+#include "sim_objects/default_trick_sys.sm"
+##include "BasicMSD/include/MassSpringDamper.hh"
+
+class MassSpringDamperSimObject : public Trick::SimObject
+{
+    public:
+        MassSpringDamper plant;
+
+        MassSpringDamperSimObject() {
+            //tag jobs for TRICK compiler.
+            ("default_data") plant.DefaultData();
+             //not "scheduled" tag following NumericSim tutorial.
+            ("derivative") plant.Derivatives();
+            ("integration") trick_ret = plant.Propagate();
+        }
+};
+
+//instatiate instance of MassSpringDamperSimObject
+MassSpringDamperSimObject dyn;
+
+//define loop periodicity.
+IntegLoop plantLoop (0.001) dyn;
+
+//define integrator
+void create_connections() //currently using RK4 with 2 state variables.
+{
+    plantLoop.getIntegrator(Runge_Kutta_4, 2);
+}

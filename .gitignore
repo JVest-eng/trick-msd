@@ -1,0 +1,33 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Trick generated files
+/build/
+/.trick/
+/S_source.cpp
+/S_source.hh
+/S_main*.exe
+/makefile
+io_*.cpp
+*_py.cpp
+*_py.i
+/DP_Product/
+*.resource
+
+# Simulation output
+RUN_*/log_*
+RUN_*/chkpnt*
+RUN_*/run_summary
+
+# Compiled objects
+*.o
+*.so
+*.a
+
+# IDE configuration
+.vscode/
+
+# Temporary files
+*.log

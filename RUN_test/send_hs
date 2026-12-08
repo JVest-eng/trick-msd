@@ -1,0 +1,25 @@
+|L   0|2026/12/08,03:39:01.429160|DESKTOP-R8V1ACK| |T 0|10.000000| 
+     REALTIME SHUTDOWN STATS:
+            ACTUAL INIT TIME:        0.388
+         ACTUAL ELAPSED TIME:        0.927
+|L   0|2026/12/08,03:39:02.866703|DESKTOP-R8V1ACK| |T 0|10.000000| 
+SIMULATION TERMINATED IN
+  PROCESS: 0
+  ROUTINE: Executive_loop_single_thread.cpp:98
+  DIAGNOSTIC: Reached termination time
+
+              SIMULATION START TIME:        0.000
+               SIMULATION STOP TIME:       10.000
+            SIMULATION ELAPSED TIME:       10.000
+                 USER CPU TIME USED:        0.202
+               SYSTEM CPU TIME USED:        0.153
+              SIMULATION / CPU TIME:       28.234
+       INITIALIZATION USER CPU TIME:        0.182
+     INITIALIZATION SYSTEM CPU TIME:        0.080
+               SIMULATION RAM USAGE:       59.332MB
+      (External program RAM usage not included!)
+  VOLUNTARY CONTEXT SWITCHES (INIT):         1447
+INVOLUNTARY CONTEXT SWITCHES (INIT):            1
+   VOLUNTARY CONTEXT SWITCHES (RUN):         3029
+ INVOLUNTARY CONTEXT SWITCHES (RUN):            1
+

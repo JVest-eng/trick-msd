@@ -1,0 +1,41 @@
+def create_record_group(name, cycle, variables):
+
+    group = trick.DRAscii(name)
+
+    group.set_freq(trick.DR_Always)
+    group.set_cycle(cycle)
+    group.set_single_prec_only(False)
+
+    for variable in variables:
+        group.add_variable(variable)
+
+    trick.add_data_record_group(
+        group, trick.DR_Buffer
+    )
+
+    group.thisown = 0
+    group.enable()
+
+    return group
+
+
+drg = {}
+
+drg["plant"] = create_record_group(
+    "plant",
+    0.01,
+    [
+        "dyn.plant.Position",
+        "dyn.plant.Velocity",
+        "dyn.plant.Acceleration"
+    ]
+)
+
+drg["forces"] = create_record_group(
+    "forces",
+    0.02,
+    [
+        "dyn.plant.Disturbance",
+        "dyn.plant.ControllerForce"
+    ]
+)

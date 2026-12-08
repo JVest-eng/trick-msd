@@ -1,0 +1,2 @@
+TRICK_CFLAGS += -I$(CURDIR)/Models
+TRICK_CXXFLAGS += -I$(CURDIR)/Models
