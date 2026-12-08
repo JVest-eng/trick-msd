@@ -15,11 +15,13 @@ io_*.cpp
 *_py.i
 /DP_Product/
 *.resource
+*.zip
 
 # Simulation output
 RUN_*/log_*
 RUN_*/chkpnt*
 RUN_*/run_summary
+RUN_test/S_*
 
 # Compiled objects
 *.o
