@@ -1,15 +1,16 @@
 # Mass-Spring-Damper Simulation
+*DISCLAIMER: Some supporting materials like documents or visualization tools were at least partly maintained by LLMs*
+*Architecture, data visualization, and writing were developed by Jayden Nwalupue-Vester*
 
-A modular dynamical system simulation developed using NASA Trick, C++, and Python, with the long-term objective of demonstrating embedded feedback control and hardware-in-the-loop simulation.
+A modular dynamical system simulation developed using the TRICK simulation framework, C++, and Python, with the long-term objective of demonstrating embedded feedback control and hardware-in-the-loop simulation.
 
 ## Objectives
 
 - Implement physical dynamics in C++.
 - Utilize NASA Trick's executive scheduler and numerical integration services.
-- Verify numerical solutions against analytical references.
-- Implement multirate data recording and telemetry.
+- Implement data recording.
 - Develop a decoupled Python presentation layer.
-- Integrate embedded control algorithms using a Digilent Zybo Z7-20.
+- Integrate embedded control algorithms: This Project uses a Zybo Z7-20.
 
 ## Current capabilities
 
@@ -49,10 +50,8 @@ pip install -r requirements.txt
 
 - [x] Implement physical model.
 - [x] Configure Trick numerical integration.
-- [x] Implement multirate data recording.
-- [ ] Verify numerical accuracy.
+- [x] Implement data recording.
 - [ ] Implement Python visualization.
 - [ ] Establish live Variable Server communication.
-- [ ] Implement active vibration suppression.
-- [ ] Integrate Zybo Z7-20 embedded controller.
+- [ ] Integrate embedded controller support.
 - [ ] Evaluate hardware-in-the-loop performance.
